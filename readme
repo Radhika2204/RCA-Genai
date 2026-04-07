@@ -1,0 +1,22 @@
+Layer 1 — codebase indexing (one-time + incremental)
+Azure DevOps API
+Clone/fetch C# repo
+Roslyn parser
+Parse C# syntax trees
+Roslyn extracts from every .cs file:
+Per-file metadata
+Class names + namespaces
+Method signatures
+Properties + fields
+Interfaces implemented
+Relationships
+Class A calls Class B
+A inherits from B
+A implements IFoo
+A uses B.Method()
+Vector store
+Azure AI Search / Chroma
+Graph store
+Neo4j / NetworkX
+Two indexes ready
+Semantic search + dependency tracing
